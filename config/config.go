@@ -17,10 +17,10 @@ var (
 
 func LoadConfig() {
 	_ = godotenv.Load()
-	DBUser = getEnv("DB_USER", "superuser")
-	DBPass = getEnv("DB_PASSWORD", "FazaGanteng123")
+	DBUser = getEnv("DB_USER", "postgres")
+	DBPass = getEnv("DB_PASSWORD", "faza123_")
 	DBName = getEnv("DB_NAME", "upistars_data")
-	DBHost = getEnv("DB_HOST", "128.199.241.19")
+	DBHost = getEnv("DB_HOST", "localhost")
 	DBPort = getEnv("DB_PORT", "5432")
 
 	log.Printf("Config loaded: DB_HOST=%s DB_NAME=%s", DBHost, DBName)

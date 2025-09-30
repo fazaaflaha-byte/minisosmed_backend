@@ -10,7 +10,7 @@ import (
 )
 
 func ListenNotifications(db *sql.DB, hub *Hub) {
-	connStr := "postgres://superuser:FazaGanteng123@localhost:5432/upistars_data?sslmode=disable"
+	connStr := "postgres://postgres:faza123_@localhost:5432/upistars_data?sslmode=disable"
 	listener := pq.NewListener(connStr, 10*time.Second, time.Minute, nil)
 
 	// dengarkan kedua channel
